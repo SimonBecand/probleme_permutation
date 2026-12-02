@@ -15,7 +15,7 @@ M_2 = charger_instance_lop("instance_002.txt")
 
 #"""
 print("Grasp:")
-print(grasp(M_1, nb_iterations=10, recherche_locale="both"))
+print(grasp(M_1, nb_iterations=10, recherche_locale="None"))
 #"""
 
 """

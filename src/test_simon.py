@@ -17,7 +17,7 @@ import matplotlib.pyplot as plt
 
 L = []
 
-for i in range(1, 10):
+for i in range(2, 10):
     L.append([
         i,
         grasp(M_1, nb_iterations=i*2, recherche_locale="insertion")[1],
