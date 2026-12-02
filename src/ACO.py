@@ -193,9 +193,9 @@ def ACO(M_original,n_fourmis,n_iterations,alpha,betha,gamma,recherche_locale=Non
                 M,copyP=modification_apres_choix(M,copyP,choix_colonne)
             
             if recherche_locale == "insertion":
-                Pi_voisin= recherche_local_insertion(Pi,M_original)(0)
+                Pi_voisin= recherche_local_insertion(Pi,M_original)[0]
             elif recherche_locale == "echange":
-                Pi_voisin = echange(Pi,M_original)(0)
+                Pi_voisin = echange(Pi,M_original)[0]
             else:
                 Pi_voisin = Pi
             Pis.append(Pi_voisin)
