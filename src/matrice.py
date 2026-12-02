@@ -12,11 +12,10 @@ def charger_instance_lop(nom_fichier, dossier="src/instances/groupe_A"):
     M = np.loadtxt(chemin, skiprows=1, dtype=int)
     
     # IMPORTANT : On remet la diagonale à 0 car dans ces instances IO,
-    # la diagonale contient des flux internes qui fausseraient votre glouton
+    # la diagonale contient des flux internes qui fausseraient notre glouton
     np.fill_diagonal(M, 0)
     
     return M
 
-if __name__=="__main__":
-    M = charger_instance_lop("instance_001.txt")
-    print(M) 
+M = charger_instance_lop("instance_001.txt")
+print(M) j 
