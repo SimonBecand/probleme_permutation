@@ -7,7 +7,7 @@ from recherche_locale_insertion import recherche_local_insertion
 from score import score
 from matrice import charger_instance_lop
 
-
+random.seed(42)
 
 def glouton(M):
     dictionnaire_score = {}
@@ -79,7 +79,7 @@ def choix_prochaine_colonne(M,P,alpha,beta):
         poids.append((score1[c]**beta)*(score2[c]**alpha))
     if sum(poids) <= 0:
         return random.choice(candidat)
-    colonne = random.choices(candidat, weights=poids, k=1)[0]
+    colonne = random.choices(candidat, weights=poids, k=1,)[0]
     return colonne
 
 
