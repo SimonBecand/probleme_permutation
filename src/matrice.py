@@ -17,5 +17,6 @@ def charger_instance_lop(nom_fichier, dossier="src/instances/groupe_A"):
     
     return M
 
-M = charger_instance_lop("instance_001.txt")
-print(M) j 
+if __name__=="__main__":
+    M = charger_instance_lop("instance_001.txt")
+    print(M)
