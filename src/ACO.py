@@ -6,6 +6,7 @@ from recherche_locale_permutation import echange
 from recherche_locale_insertion import recherche_local_insertion
 from score import score
 from matrice import charger_instance_lop
+import time
 
 random.seed(42)
 
@@ -168,6 +169,8 @@ print(score_pheromones(P))
 def ACO(M_original,n_fourmis,n_iterations,alpha,betha,gamma,recherche_locale=None):
     '''recherche_locale = ["None","echange","insertion"]
     '''
+    t1=time.time()
+    
     M_avec_coeff=np.copy(M_original)
     score_max = 0
     best_Pi = []
@@ -205,8 +208,8 @@ def ACO(M_original,n_fourmis,n_iterations,alpha,betha,gamma,recherche_locale=Non
             score_max = score_fourmis
             best_Pi = meilleur_fourmi
 
-
-    return best_Pi,score_max
+        temps=time.time()-t1
+    return best_Pi,score_max,temps
 
 
 
