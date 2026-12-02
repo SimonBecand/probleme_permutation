@@ -17,5 +17,5 @@ M_2 = charger_instance_lop("instance_002.txt")
 
 
 print(aconul(M_1, n_fourmis=10, n_iterations=10, alpha=1, betha=1, gamma=0.5, recherche_locale="both"))
-print(acofort(M_1, n_fourmis=10, n_iterations=10, alpha=1, betha=1, gamma=0.5, recherche_locale="both"))
+print(acofort(M_1, n_fourmis=20, n_iterations=20, alpha=1, beta=1, gamma=0.5, recherche_locale="both"))
 
