@@ -1,9 +1,6 @@
-
-from ACO import ACO
 from matrice import charger_instance_lop
 from grasp import grasp
-import matplotlib.pyplot as plt
-import numpy as np
+
 
 
 # ==========================================
@@ -15,7 +12,7 @@ M_2 = charger_instance_lop("instance_002.txt")
 
 #"""
 print("Grasp:")
-print(grasp(M_1, nb_iterations=10, recherche_locale="None"))
+print(grasp(M_1, nb_iterations=1, recherche_locale="both"))
 #"""
 
 """
