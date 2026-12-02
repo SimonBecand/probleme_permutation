@@ -1,6 +1,6 @@
 import numpy as np
 
-def score(Pi, M):
+def scoree(Pi, M):
     # 1. On convertit Pi (numéroté de 1 à n) en indices NumPy (0 à n-1)
     idx = np.asarray(Pi, dtype=int) - 1
     
