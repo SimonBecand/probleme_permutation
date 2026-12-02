@@ -2,7 +2,7 @@ import numpy as np
 import random
 from recherche_locale_insertion import recherche_local_insertion
 from recherche_locale_permutation import echange
-from score import score
+import score as sc
 
 
 def grasp(M_original,nb_iterations,recherche_locale=None):
@@ -28,7 +28,7 @@ def grasp(M_original,nb_iterations,recherche_locale=None):
                     pi,score=pi2,score2
 
             else:
-                score=score(pi,M_original)
+                score=sc.score(pi,M_original)
             
             if meilleur_score<score:
                 meilleur_score=score
