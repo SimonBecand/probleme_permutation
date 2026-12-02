@@ -77,7 +77,8 @@ def choix_prochaine_colonne(M,P,alpha,beta):
 
     for c in candidat :
         poids.append((score1[c]**beta)*(score2[c]**alpha))
-
+    if sum(poids) <= 0:
+        return random.choice(candidat)
     colonne = random.choices(candidat, weights=poids, k=1)[0]
     return colonne
 
