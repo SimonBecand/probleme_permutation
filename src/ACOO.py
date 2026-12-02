@@ -4,7 +4,7 @@ import numpy as np
 from matrice import charger_instance_lop
 from recherche_locale_insertion import recherche_local_insertion
 from recherche_locale_permutation import echange
-from score import score
+from scoreeee import scoree
 
 random.seed(42)
 
@@ -93,7 +93,7 @@ def ajout_pheromones(liste_pi, P, gamma, M, recherche_locale=None):
     P = np.maximum(gamma * P, 0.01)
 
     # 2. Évaluation de toutes les fourmis de la génération
-    scores = [score(pi, M) for pi in liste_pi]
+    scores = [scoree(pi, M) for pi in liste_pi]
     idx_best = int(np.argmax(scores))
     meilleur_pi = liste_pi[idx_best]
     meilleur_score = scores[idx_best]
@@ -101,12 +101,12 @@ def ajout_pheromones(liste_pi, P, gamma, M, recherche_locale=None):
     # 3. Recherche locale appliquée UNIQUEMENT sur la meilleure fourmi (gain de temps massif)
     if recherche_locale == "insertion":
         meilleur_pi = recherche_local_insertion(meilleur_pi, M)[0]
-        meilleur_score = score(meilleur_pi, M)
+        meilleur_score = scoree(meilleur_pi, M)
         liste_pi[idx_best] = meilleur_pi
         scores[idx_best] = meilleur_score
     elif recherche_locale == "echange":
         meilleur_pi = echange(meilleur_pi, M)[0]
-        meilleur_score = score(meilleur_pi, M)
+        meilleur_score = scoree(meilleur_pi, M)
         liste_pi[idx_best] = meilleur_pi
         scores[idx_best] = meilleur_score
 
@@ -170,16 +170,16 @@ def ACO(M_original, n_fourmis, n_iterations, alpha, beta, gamma, recherche_local
 if __name__ == "__main__":
     import time
 
-    M_50 = charger_instance_lop("instance_001.txt", dossier="src/instances/groupe_A")
+    M_50 = charger_instance_lop("instance_050.txt", dossier="src/instances/groupe_A")
 
     debut = time.time()
     best_pi, best_score = ACO(
         M_50,
         n_fourmis=30,
-        n_iterations=50,
-        alpha=1.0,
-        beta=1.5,
-        gamma=0.85,
+        n_iterations=30,
+        alpha=15,
+        beta=10,
+        gamma=0.2,
         recherche_locale="insertion",
     )
     duree = time.time() - debut

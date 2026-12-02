@@ -141,12 +141,10 @@ def score_pheromones(Copie_P):
     #Normalisation du score
     for indice in dico_score_pheromone.keys():
         if score_tot == 0:
-            for indice in dico_score_pheromone:
-                dico_score_pheromone[indice] = 1 / len(Copie_P)
+            dico_score_pheromone[indice] = 1 / len(Copie_P)
 
         else:
-            for indice in dico_score_pheromone:
-                dico_score_pheromone[indice] /= score_tot
+            dico_score_pheromone[indice] /= score_tot
     return dico_score_pheromone
 
 """     
