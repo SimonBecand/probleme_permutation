@@ -15,4 +15,4 @@ M_2 = charger_instance_lop("instance_002.txt")
 
 #print(grasp(M_1, nb_iterations=10, recherche_locale="insertion"))
 print("ACO:")
-print(ACO(M_2, n_fourmis=100, n_iterations=10, alpha=0.5, betha=0.5, gamma=0.5, recherche_locale=None))
+print(ACO(M_2, n_fourmis=10, n_iterations=10, alpha=0.5, betha=0.5, gamma=0.5, recherche_locale=None))
