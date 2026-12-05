@@ -170,17 +170,17 @@ def ACO(M_original, n_fourmis, n_iterations, alpha, beta, gamma, recherche_local
 if __name__ == "__main__":
     import time
 
-    M_50 = charger_instance_lop("instance_050.txt", dossier="src/instances/groupe_A")
+    M_50 = charger_instance_lop("instance_001.txt", dossier="src/instances/groupe_A")
 
     debut = time.time()
     best_pi, best_score = ACO(
         M_50,
-        n_fourmis=30,
-        n_iterations=30,
-        alpha=15,
+        n_fourmis=20,
+        n_iterations=20,
+        alpha=10,
         beta=10,
-        gamma=0.2,
-        recherche_locale="insertion",
+        gamma=0.1,
+        recherche_locale="echange",
     )
     duree = time.time() - debut
 
